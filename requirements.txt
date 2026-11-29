@@ -1,0 +1,6 @@
+chromadb>=1.0.0
+sentence-transformers>=3.0.0
+pypdf>=5.0.0
+streamlit>=1.40.0
+google-genai>=1.0.0
+openai>=1.50.0

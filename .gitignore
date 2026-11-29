@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.chroma_db/
+.codegraph/
+.env
+.DS_Store
