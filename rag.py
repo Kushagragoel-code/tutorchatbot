@@ -10,6 +10,7 @@ from typing import Iterable
 
 import chromadb
 from pypdf import PdfReader
+
 from sentence_transformers import SentenceTransformer
 
 DEFAULT_EMBED_MODEL = "all-MiniLM-L6-v2"
